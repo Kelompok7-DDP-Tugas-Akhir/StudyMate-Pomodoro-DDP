@@ -48,3 +48,10 @@ def validasi_input_sesi(matkul: str, durasi_fokus: int) -> tuple[bool, str]:
     if durasi_fokus <= 0:
         return False, "Durasi fokus harus lebih dari 0 menit."
     return True, "Valid"
+
+def hitung_total_statistik(riwayat: list) -> tuple[int, int, int]:
+    """Mengembalikan (total_sesi, total_menit_fokus, total_menit_istirahat)"""
+    total_sesi = len(riwayat)
+    total_fokus = sum(item["durasi_fokus"] for item in riwayat)
+    total_istirahat = sum(item["durasi_istirahat"] for item in riwayat)
+    return total_sesi, total_fokus, total_istirahat
