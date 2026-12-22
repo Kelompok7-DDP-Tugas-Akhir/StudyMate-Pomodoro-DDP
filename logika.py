@@ -62,3 +62,9 @@ def hitung_sisa_target_menit(total_menit_fokus: int, target_jam: float) -> int:
         return 0
     target_menit = int(round(target_jam * 60))
     return max(target_menit - total_menit_fokus, 0)
+
+def durasi_fokus_efektif(durasi_preset: int, sisa_menit: int, batasi_target: bool = True) -> int:
+    """Menyesuaikan durasi fokus ke sisa target harian agar tidak melebihi target."""
+    if not batasi_target:
+        return durasi_preset
+    return min(durasi_preset, max(sisa_menit, 0))
