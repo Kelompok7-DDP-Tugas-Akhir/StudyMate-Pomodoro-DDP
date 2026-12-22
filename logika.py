@@ -55,3 +55,10 @@ def hitung_total_statistik(riwayat: list) -> tuple[int, int, int]:
     total_fokus = sum(item["durasi_fokus"] for item in riwayat)
     total_istirahat = sum(item["durasi_istirahat"] for item in riwayat)
     return total_sesi, total_fokus, total_istirahat
+
+def hitung_sisa_target_menit(total_menit_fokus: int, target_jam: float) -> int:
+    """Menghitung sisa menit fokus sebelum melewati target harian."""
+    if target_jam <= 0:
+        return 0
+    target_menit = int(round(target_jam * 60))
+    return max(target_menit - total_menit_fokus, 0)
