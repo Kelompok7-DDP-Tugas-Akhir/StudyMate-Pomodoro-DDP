@@ -39,3 +39,12 @@ class BelajarIntensif(SesiBelajar):
         data = super().to_dict()
         data["mode"] = "Intensif (50/10)"
         return data
+
+
+# --- FUNGSI VALIDASI & PENGOLAHAN DATA ---
+def validasi_input_sesi(matkul: str, durasi_fokus: int) -> tuple[bool, str]:
+    if not matkul or matkul.strip() == "":
+        return False, "Nama mata kuliah tidak boleh kosong."
+    if durasi_fokus <= 0:
+        return False, "Durasi fokus harus lebih dari 0 menit."
+    return True, "Valid"
