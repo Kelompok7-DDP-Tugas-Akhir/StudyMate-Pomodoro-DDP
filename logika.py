@@ -55,3 +55,10 @@ def hitung_total_statistik(riwayat: list) -> tuple[int, int, int]:
     total_fokus = sum(item["durasi_fokus"] for item in riwayat)
     total_istirahat = sum(item["durasi_istirahat"] for item in riwayat)
     return total_sesi, total_fokus, total_istirahat
+
+def filter_riwayat_matkul(riwayat: list, kata_kunci: str) -> list:
+    """Mencari riwayat sesi berdasarkan kata kunci mata kuliah."""
+    if not kata_kunci or kata_kunci.strip() == "":
+        return riwayat
+    keyword = kata_kunci.strip().lower()
+    return [item for item in riwayat if keyword in item["matkul"].lower()]
