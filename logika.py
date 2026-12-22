@@ -90,3 +90,10 @@ def rekap_per_matkul(riwayat: list) -> dict:
         mk = item["matkul"].strip().title()
         rekap[mk] = rekap.get(mk, 0) + item["durasi_fokus"]
     return rekap
+
+def filter_riwayat_matkul(riwayat: list, kata_kunci: str) -> list:
+    """Mencari riwayat sesi berdasarkan kata kunci mata kuliah."""
+    if not kata_kunci or kata_kunci.strip() == "":
+        return riwayat
+    keyword = kata_kunci.strip().lower()
+    return [item for item in riwayat if keyword in item["matkul"].lower()]
