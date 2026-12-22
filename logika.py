@@ -82,3 +82,11 @@ def evaluasi_target(total_menit_fokus: int, target_jam: float) -> tuple[float, s
     else:
         status = "Terus Fokus, Kamu Bisa!"
     return round(persen, 1), status
+
+def rekap_per_matkul(riwayat: list) -> dict:
+    """Mengelompokkan dan menjumlahkan total menit fokus per mata kuliah."""
+    rekap = {}
+    for item in riwayat:
+        mk = item["matkul"].strip().title()
+        rekap[mk] = rekap.get(mk, 0) + item["durasi_fokus"]
+    return rekap
