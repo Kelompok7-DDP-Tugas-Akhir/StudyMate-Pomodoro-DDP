@@ -68,3 +68,17 @@ def durasi_fokus_efektif(durasi_preset: int, sisa_menit: int, batasi_target: boo
     if not batasi_target:
         return durasi_preset
     return min(durasi_preset, max(sisa_menit, 0))
+
+def evaluasi_target(total_menit_fokus: int, target_jam: float) -> tuple[float, str]:
+    """Menghitung persentase dan status pencapaian target harian."""
+    if target_jam <= 0:
+        return 0.0, "Target belum diatur"
+    target_menit = target_jam * 60
+    persen = min((total_menit_fokus / target_menit) * 100, 100.0)
+    if persen >= 100:
+        status = "Target Tercapai!"
+    elif persen >= 50:
+        status = "Setengah Jalan, Semangat!"
+    else:
+        status = "Terus Fokus, Kamu Bisa!"
+    return round(persen, 1), status
