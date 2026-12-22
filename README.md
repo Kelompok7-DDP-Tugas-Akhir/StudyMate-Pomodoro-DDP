@@ -95,4 +95,4 @@ StudyMate-Pomodoro-DDP/
 - [@ariqalghiffari](https://github.com/ariqalghiffari)
 - [@akmalnarayan08](https://github.com/akmalnarayan08)
 - [@naylasyahputri58-netizen](https://github.com/naylasyahputri58-netizen)
-- [@Linggar_1](https://github.com/Linggar_1)
+- [@pandulinggar](https://github.com/PanduLgg)
