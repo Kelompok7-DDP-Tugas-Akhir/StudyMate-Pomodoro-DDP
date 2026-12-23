@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1628.4656666666665 1436.018" width="1628.4656666666665" height="1436.018" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="756.5405,496.43499999999983 756.5405,544.4349999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="756.5405,581.3349999999998 756.5405,629.3349999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="756.5405,666.2349999999998 756.5404999999998,714.2349999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ya" points="706.8933333333332,962.4708333333331 706.8933333333332,1048.1179999999997 588.4069999999999,1048.1179999999997 588.4069999999999,1128.4179999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="588.4069999999999,1165.3179999999998 588.4069999999999,1201.3179999999998 803.1101666666666,1201.3179999999998 803.1101666666666,1225.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Tidak" points="806.1876666666666,962.470833333333 806.1876666666666,1048.1179999999997 924.674,1048.1179999999997 924.674,1201.3179999999998 883.9926666666667,1201.3179999999998 883.9926666666667,1225.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="883.9926666666667,1262.2179999999998 883.9926666666667,1268.2179999999998 338.4124583333333,1268.2179999999998 338.4124583333333,1274.2179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="338.4124583333333,1311.118 338.4124583333333,1347.118 286.80866666666657,1347.118 286.80866666666657,1359.118" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="163.40433333333328,1359.118 163.40433333333328,1347.118 44.91800000000007,1347.118 44.91800000000007,866.3179999999998 181.5406333333333,866.3179999999998 181.5406333333333,245.40589999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Klik Pause" points="240.2280333333333,304.09329999999994 240.2280333333333,878.3179999999998 139.8780000000001,878.3179999999998 139.87800000000004,958.6179999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="J" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="139.87800000000004,995.5179999999997 139.87800000000004,1268.2179999999998 338.4124583333333,1268.2179999999998 338.4124583333333,1274.2179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I" data-to="K" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Klik Reset" points="298.9154333333333,304.09329999999994 298.9154333333333,878.3179999999998 251.1400000000001,878.3179999999998 251.14000000000007,1043.5179999999996" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="K" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="251.1400000000001,1080.4179999999997 251.1400000000001,1268.2179999999998 338.4124583333333,1268.2179999999998 338.4124583333333,1274.2179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I" data-to="L" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Klik Skip atau waktu habis (00:00)" points="357.60283333333325,245.40589999999997 357.60283333333325,345.43699999999995 1310.7339999999997,345.43699999999995 1310.734,425.73699999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="L" data-to="M" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1310.734,462.63699999999994 1310.7339999999995,510.63699999999994" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M" data-to="N" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1310.7339999999995,547.5369999999999 1310.7339999999997,595.5369999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="N" data-to="O" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1310.7339999999997,632.4369999999999 1310.7339999999995,680.4369999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="O" data-to="P" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1310.7339999999995,717.3369999999999 1310.7339999999997,765.3369999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Lanjut sesi berikutnya" points="1251.453833333333,1061.7378333333331 1251.453833333333,1201.3179999999998 964.8751666666666,1201.3179999999998 964.8751666666666,1225.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P" data-to="Q" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Lihat hasil belajar" points="1370.0141666666664,1061.7378333333331 1370.0141666666666,1225.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Q" data-to="R" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1370.0141666666666,1262.2179999999998 1370.0141666666664,1322.2179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="D" data-to="E" data-label="Ya">
+  <rect x="572.9069999999999" y="1055.1179999999997" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="588.266" y="1070.2679999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ya</text>
+</g>
+<g class="edge-label" data-from="D" data-to="F" data-label="Tidak">
+  <rect x="902.174" y="1055.1179999999997" width="44.974" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="924.661" y="1070.2679999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Tidak</text>
+</g>
+<g class="edge-label" data-from="I" data-to="J" data-label="Klik Pause">
+  <rect x="105.3780000000001" y="885.3179999999998" width="68.14" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="139.4480000000001" y="900.4679999999997" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Klik Pause</text>
+</g>
+<g class="edge-label" data-from="I" data-to="K" data-label="Klik Reset">
+  <rect x="218.6400000000001" y="885.3179999999998" width="64.57600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="250.9280000000001" y="900.4679999999997" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Klik Reset</text>
+</g>
+<g class="edge-label" data-from="I" data-to="L" data-label="Klik Skip atau waktu habis (00:00)">
+  <rect x="1224.7339999999997" y="352.43699999999995" width="171.496" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1310.4819999999997" y="367.58699999999993" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Klik Skip atau waktu habis (00:00)</text>
+</g>
+<g class="edge-label" data-from="P" data-to="F" data-label="Lanjut sesi berikutnya">
+  <rect x="1189.953833333333" y="1164.0179999999998" width="122.19400000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1251.050833333333" y="1179.168" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Lanjut sesi berikutnya</text>
+</g>
+<g class="edge-label" data-from="P" data-to="Q" data-label="Lihat hasil belajar">
+  <rect x="1319.5141666666664" y="1164.0179999999998" width="100.81000000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1369.9191666666663" y="1179.168" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Lihat hasil belajar</text>
+</g>
+<g class="node" data-id="A" data-label="Mulai: Pengguna membuka aplikasi StudyMate di browser" data-shape="stadium">
+  <rect x="568.8405" y="459.53499999999985" width="375.3999999999998" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="756.5405" y="477.98499999999984" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Mulai: Pengguna membuka aplikasi StudyMate di browser</text>
+</g>
+<g class="node" data-id="B" data-label="Halaman utama tampil: Logo StudyMate, Timer default 25:00 (Focus), dan Progress Target 0%" data-shape="rectangle">
+  <rect x="468.435" y="544.4349999999998" width="576.2109999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="756.5405" y="562.8849999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Halaman utama tampil: Logo StudyMate, Timer default 25:00 (Focus), dan Progress Target 0%</text>
+</g>
+<g class="node" data-id="C" data-label="Pengguna mengisi kolom Mata Kuliah / Tugas" data-shape="rectangle">
+  <rect x="605.1495" y="629.3349999999998" width="302.7819999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="756.5405" y="647.7849999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Pengguna mengisi kolom Mata Kuliah / Tugas</text>
+</g>
+<g class="node" data-id="D" data-label="Ingin ubah pengaturan timer atau target?" data-shape="diamond">
+  <polygon points="756.5404999999998,714.2349999999999 905.4819999999997,863.1764999999998 756.5404999999998,1012.1179999999997 607.5989999999999,863.1764999999998" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="756.5404999999998" y="863.1764999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Ingin ubah pengaturan timer atau target?</text>
+</g>
+<g class="node" data-id="E" data-label="Buka Pengaturan Timer: pilih Reguler (25/5), Intensif (50/10), atau Santai (5/3), serta atur Target Jam Harian" data-shape="rectangle">
+  <rect x="262.14000000000004" y="1128.4179999999997" width="652.5339999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="588.4069999999999" y="1146.8679999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Buka Pengaturan Timer: pilih Reguler (25/5), Intensif (50/10), atau Santai (5/3), serta atur Target Jam Harian</text>
+</g>
+<g class="node" data-id="F" data-label="Tampilan angka timer menyesuaikan pengaturan" data-shape="rectangle">
+  <rect x="722.2276666666667" y="1225.3179999999998" width="323.5299999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="883.9926666666667" y="1243.7679999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Tampilan angka timer menyesuaikan pengaturan</text>
+</g>
+<g class="node" data-id="G" data-label="Pengguna klik tombol Start" data-shape="rectangle">
+  <rect x="240.7439583333333" y="1274.2179999999998" width="195.33699999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="338.4124583333333" y="1292.668" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Pengguna klik tombol Start</text>
+</g>
+<g class="node" data-id="H" data-label="Timer berjalan mundur dan pengguna mulai fokus belajar" data-shape="rectangle">
+  <rect x="40" y="1359.118" width="370.2129999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="225.10649999999995" y="1377.568" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Timer berjalan mundur dan pengguna mulai fokus belajar</text>
+</g>
+<g class="node" data-id="I" data-label="Apa yang terjadi selama timer berjalan?" data-shape="diamond">
+  <polygon points="269.57173333333327,40 416.2902333333333,186.71849999999998 269.57173333333327,333.43699999999995 122.85323333333329,186.71849999999998" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.57173333333327" y="186.71849999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Apa yang terjadi selama timer berjalan?</text>
+</g>
+<g class="node" data-id="J" data-label="Timer jeda sementara" data-shape="rectangle">
+  <rect x="55.91800000000006" y="958.6179999999997" width="167.92" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="139.87800000000004" y="977.0679999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Timer jeda sementara</text>
+</g>
+<g class="node" data-id="K" data-label="Timer kembali ke menit awal" data-shape="rectangle">
+  <rect x="150.8780000000001" y="1043.5179999999996" width="200.52399999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="251.1400000000001" y="1061.9679999999996" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Timer kembali ke menit awal</text>
+</g>
+<g class="node" data-id="L" data-label="Sesi Focus selesai dan muncul notifikasi balon" data-shape="rectangle">
+  <rect x="1154.897" y="425.73699999999997" width="311.6739999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1310.734" y="444.18699999999995" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Sesi Focus selesai dan muncul notifikasi balon</text>
+</g>
+<g class="node" data-id="M" data-label="Sesi otomatis tersimpan ke Riwayat &amp; progress bar target harian bertambah" data-shape="rectangle">
+  <rect x="1072.6459999999997" y="510.63699999999994" width="476.1759999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1310.7339999999995" y="529.087" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Sesi otomatis tersimpan ke Riwayat &amp; progress bar target harian bertambah</text>
+</g>
+<g class="node" data-id="N" data-label="Timer otomatis berpindah ke Short Break" data-shape="rectangle">
+  <rect x="1170.8284999999996" y="595.5369999999999" width="279.81100000000004" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1310.7339999999997" y="613.987" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Timer otomatis berpindah ke Short Break</text>
+</g>
+<g class="node" data-id="O" data-label="Pengguna beristirahat (Start / Skip Short Break)" data-shape="rectangle">
+  <rect x="1150.8214999999996" y="680.4369999999999" width="319.825" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1310.7339999999995" y="698.887" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Pengguna beristirahat (Start / Skip Short Break)</text>
+</g>
+<g class="node" data-id="P" data-label="Ingin lihat hasil belajar atau lanjut sesi berikutnya?" data-shape="diamond">
+  <polygon points="1310.7339999999997,765.3369999999998 1488.5744999999997,943.1774999999998 1310.7339999999997,1121.0179999999998 1132.8934999999997,943.1774999999998" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1310.7339999999997" y="943.1774999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Ingin lihat hasil belajar atau lanjut sesi berikutnya?</text>
+</g>
+<g class="node" data-id="Q" data-label="Buka Ringkasan &amp; Riwayat: lihat tabel rekap per matkul &amp; cari riwayat" data-shape="rectangle">
+  <rect x="1151.5626666666667" y="1225.3179999999998" width="436.90299999999974" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1370.0141666666666" y="1243.7679999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Buka Ringkasan &amp; Riwayat: lihat tabel rekap per matkul &amp; cari riwayat</text>
+</g>
+<g class="node" data-id="R" data-label="Selesai: Pengguna menutup aplikasi" data-shape="stadium">
+  <rect x="1244.1876666666665" y="1322.2179999999998" width="251.65299999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1370.0141666666664" y="1340.668" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Selesai: Pengguna menutup aplikasi</text>
+</g>
+</svg>
